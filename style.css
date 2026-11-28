@@ -1,0 +1,83 @@
+/* Copy of the Wix design: Times New Roman, black text, blue accent #1588FB. */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Times New Roman",Times,"Liberation Serif",serif;color:#000;background:#fff;min-width:1000px;overflow-x:hidden;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+p{margin:0}
+
+/* header */
+.hdr{position:relative;height:78px}
+.slash{position:absolute;left:27px;top:28px;width:20px;height:44px}
+.slash svg,.fslash svg{display:block;width:100%;height:100%}
+.logo{position:absolute;left:47px;top:29px;font-size:20px;line-height:22px}
+.nav{position:absolute;left:calc(85% - 638.25px);top:28px;display:flex;height:50px}
+.nav a{display:block;padding:0 5px;font-size:18px;line-height:50px;text-align:center;white-space:nowrap}
+.nav a:nth-child(1){width:102px}
+.nav a:nth-child(2){width:55px}
+.nav a:nth-child(3),.nav a:nth-child(4){width:96px}
+.nav a.on,.nav a:hover{color:#1588FB}
+.contact{position:absolute;left:calc(92.5% - 74.125px);top:34px;width:139px;height:40px;border:2.7px solid #1588FB;background:#fff;color:#1588FB;font-size:14px;line-height:19.6px;display:flex;align-items:center;justify-content:center}
+.contact:hover{background:#1588FB;color:#fff}
+
+/* page area */
+.main{position:relative}
+
+/* home */
+.photo{position:absolute;left:calc(50% - 406.5px);top:96px;width:184px;height:221px;object-fit:cover;display:block}
+.intro{position:absolute;left:calc(50% - 161.5px);top:65px;width:630px;font-size:17px;line-height:23.8px}
+
+/* cv */
+.cvbtn{position:absolute;left:calc(50% - 143.5px);top:46px;width:284px;height:40px;background:#1588FB;color:#fff;font-size:16px;letter-spacing:.1em;display:flex;align-items:center;justify-content:center}
+.cvbtn:hover{background:#0f6fd6}
+.rule{position:absolute;left:calc(50% - 490.5px);top:132px;width:980px;height:5px;border-top:.7px solid #404040}
+
+/* research */
+.h5{position:absolute;left:calc(50% - 490.5px);width:480px;margin:0;font-size:24px;font-weight:700;line-height:33.6px}
+.blk{position:absolute;left:calc(50% - 490.5px);width:974px}
+.t16{font-size:16px;line-height:22.4px}
+.t14{font-size:14px;line-height:19.6px}
+.t18{font-size:18px;line-height:25.2px}
+.s16{font-size:16px}
+.s14{font-size:14px}
+.u{text-decoration:underline}
+.blk a:hover{color:#1588FB}
+
+/* teaching */
+.th{position:absolute;left:calc(20.9375% - 195.86px);top:110px;width:279px;margin:0;font-size:56px;font-weight:400;line-height:78.4px}
+.tlist{position:absolute;left:calc(50% - 308.5px);top:130px;width:689px;font-size:16px;line-height:22.4px}
+
+/* footer: a dark line that shows only at both page edges */
+.ftr{position:relative;height:383px}
+.seg{position:absolute;top:0;width:80px;height:4.7px;background:#404040}
+.seg.l{left:0}
+.seg.r{right:0}
+.fslash{position:absolute;left:80px;top:114px;width:46px;height:98px}
+.finfo{position:absolute;left:139px;top:114px;width:382px;font-size:18px;line-height:25.2px}
+.finfo a:hover{color:#1588FB}
+.li{position:absolute;left:133px;top:238px;width:42px;height:42px}
+.li img{display:block;width:42px;height:42px}
+.copy{position:absolute;left:138px;top:306px;font-size:16px;line-height:normal;letter-spacing:.02em}
+
+/* phones and small tablets: same content, stacked */
+@media (max-width:999px){
+  body{min-width:0}
+  .hdr{height:auto;padding:22px 20px 6px 52px}
+  .slash{left:22px;top:22px}
+  .logo{position:static}
+  .nav{position:static;flex-wrap:wrap;height:auto;margin:14px 0 0 -32px}
+  .nav a{width:auto!important;padding:0 14px 0 0;line-height:40px}
+  .contact{position:static;margin:8px 0 0 -32px}
+  .main{height:auto!important;padding:28px 20px 48px}
+  .photo,.intro,.cvbtn,.rule,.h5,.blk,.th,.tlist{position:static;width:auto;max-width:100%}
+  .photo{width:184px;margin:0 0 24px}
+  .cvbtn{width:284px;max-width:100%}
+  .rule{display:none}
+  .h5{margin:28px 0 6px}
+  .h5:first-child{margin-top:0}
+  .th{font-size:44px;line-height:1.3;margin:0 0 16px}
+  .ftr{height:auto;padding:40px 20px 32px 76px}
+  .fslash{left:20px;top:40px;width:36px;height:77px}
+  .finfo{position:static;width:auto}
+  .li{position:static;display:block;margin:24px 0 0 -6px}
+  .copy{position:static;margin-top:24px}
+}
